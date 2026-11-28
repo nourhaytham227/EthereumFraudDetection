@@ -19,15 +19,14 @@ Kafka --> Pyspark --> PostgreSQL --> ML model --> Streamlit Dashboard
 6. The results of the models are displayed on a streamlit dashboard.
 
 ## Models Comparison and results
-
-|Model| Accuracy| Precision| Recall| F1
-Dummy Classifier| 0.66| 0.66| 0.66| 0.66
-Logistic Regression | 0.78| 0.79| 0.78| 0.69
-Decision Tree Classifier| 0.95| 0.95| 0.95| 0.95
-Random Forest Classfier | 0.98| 0.98| 0.98| 0.98
-SVM | 0.78| 0.81| 0.78| 0.69
-XGBoost| 0.99| 0.99| 0.99| 0.99
-
+| Model | Accuracy | Precision | Recall | F1 |
+|---|---:|---:|---:|---:|
+| Dummy Classifier | 0.66 | 0.66 | 0.66 | 0.66 |
+| Logistic Regression | 0.78 | 0.79 | 0.78 | 0.69 |
+| Decision Tree Classifier | 0.95 | 0.95 | 0.95 | 0.95 |
+| Random Forest Classifier | 0.98 | 0.98 | 0.98 | 0.98 |
+| SVM | 0.78 | 0.81 | 0.78 | 0.69 |
+| XGBoost | 0.99 | 0.99 | 0.99 | 0.99 |
 - From these results: It can be seen that the overall best model is the XGBoost across all measures: 
 accuracy, precision, recall and F1.
 
